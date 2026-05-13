@@ -9,7 +9,7 @@
 #define SWA_INSERT_PADDING(length) \
     uint8_t SWA_CONCAT(pad, __LINE__)[length]
 
-#define SWA_ASSERT_OFFSETOF(type, field, offset) \
+#define SWA_ASSERT_OFFSETOF(type, field, offset)
 
 #define SWA_ASSERT_SIZEOF(type, size) \
     static_assert(sizeof(type) == size)
